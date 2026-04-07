@@ -1,2 +1,2 @@
 # Distributed-Systems-Project
-Contributors: Homam 592027, Lorenz 591904
+Contributors (Immatrikulationsnummern): Homam 592027, Lorenz 591904
