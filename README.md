@@ -1,2 +1,2 @@
 # Distributed-Systems-Project
-Homam, Lorenz
+Contributors: Homam 592027, Lorenz 591904
